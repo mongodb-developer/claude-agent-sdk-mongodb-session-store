@@ -25,7 +25,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Check the tag matches the project version
         if: github.event_name == 'release'
@@ -65,14 +65,14 @@ jobs:
       # No cache, so a dependency missing from the package metadata can't be
       # masked by one left over from an earlier run.
       - name: Set up uv
-        uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.14"
           enable-cache: false
 
       - name: Start MongoDB
         id: mongodb
-        uses: mongodb-labs/drivers-evergreen-tools@f33b31d5ce6c444c698dba95077c1c088776a870 # v1.3.0
+        uses: mongodb-labs/drivers-evergreen-tools@5d52ccdbb60f6e1749a71ce787c9f8f7da861b15 # v1.6.0
         with:
           version: "9.0"
 
